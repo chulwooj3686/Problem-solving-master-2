@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+}
+
+/* Geometric Balance theme color overrides */
+
+/* Global backgrounds & wrapper card conversions */
+.bg-\[\#0F172A\] {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+.bg-\[\#1E293B\] {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03) !important;
+  color: #0f172a !important;
+}
+
+.bg-\[\#0D1B2E\] {
+  background-color: #f1f5f9 !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+/* Semi-transparent panel mappings to light-mode soft containers */
+.bg-\[\#0D1B2E\]\/60 {
+  background-color: rgba(241, 245, 249, 0.61) !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+.bg-\[\#0D1B2E\]\/70 {
+  background-color: rgba(241, 245, 249, 0.71) !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+.bg-\[\#0D1B2E\]\/80 {
+  background-color: rgba(241, 245, 249, 0.81) !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+.bg-slate-900\/60,
+.bg-slate-900\/40,
+.bg-slate-900\/30 {
+  background-color: #f1f5f9 !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+.bg-emerald-950\/10 {
+  background-color: #ecfdf5 !important;
+  border: 1px solid #a7f3d0 !important;
+  color: #065f46 !important;
+}
+
+.bg-purple-950\/15 {
+  background-color: #f5f3ff !important;
+  border: 1px solid #ddd6fe !important;
+}
+
+.bg-\[\#12B886\]\/10 {
+  background-color: #f0fdf4 !important;
+  border: 1px solid #bbf7d0 !important;
+  color: #15803d !important;
+}
+
+.bg-\[\#ef4444\]\/10 {
+  background-color: #fef2f2 !important;
+  border: 1px solid #fecaca !important;
+  color: #991b1b !important;
+}
+
+.bg-[#12B886]/10 {
+  background-color: #f0fdf4 !important;
+  border: 1px solid #bbf7d0 !important;
+  color: #15803d !important;
+}
+
+.bg-[#ef4444]/10 {
+  background-color: #fef2f2 !important;
+  border: 1px solid #fecaca !important;
+  color: #991b1b !important;
+}
+
+/* High-contrast labels, text overrides */
+.text-slate-100 {
+  color: #0f172a !important;
+}
+
+.text-slate-200 {
+  color: #1e293b !important;
+}
+
+.text-slate-300 {
+  color: #334155 !important;
+}
+
+.text-slate-400 {
+  color: #475569 !important;
+}
+
+.text-slate-500 {
+  color: #64748b !important;
+}
+
+span.text-slate-400, span.text-slate-500 {
+  color: #64748b !important;
+}
+
+strong {
+  color: #0f172a !important;
+}
+
+/* Form controls & Placeholders adjustment */
+input, textarea, select {
+  color: #0f172a !important;
+  background-color: #f8fafc !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  background-color: #ffffff !important;
+  border-color: #2563eb !important;
+  outline: 2px solid transparent !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* Primary actions gradient conversion to Swiss solids */
+.bg-gradient-to-r.from-blue-500.to-purple-600 {
+  background: #2563eb !important;
+  color: #ffffff !important;
+}
+
+.bg-gradient-to-r.from-blue-500.via-purple-500.to-pink-500 {
+  background: #2563eb !important;
+  color: #ffffff !important;
+}
+
+.bg-gradient-to-r.from-purple-500.to-indigo-600 {
+  background: #0f172a !important;
+  color: #ffffff !important;
+}
+
+.bg-gradient-to-r.from-purple-600.to-pink-600 {
+  background: #0f172a !important;
+  color: #ffffff !important;
+}
+
+.bg-gradient-to-r.from-amber-500.to-orange-600 {
+  background: #ea580c !important;
+  color: #ffffff !important;
+}
+
+.bg-gradient-to-r.from-emerald-500.to-teal-600 {
+  background: #059669 !important;
+  color: #ffffff !important;
+}
+
+.bg-gradient-to-r.from-teal-500.to-cyan-600 {
+  background: #0d9488 !important;
+  color: #ffffff !important;
+}
+
+.bg-gradient-to-r.from-pink-500.to-rose-600 {
+  background: #db2777 !important;
+  color: #ffffff !important;
+}
+
+.bg-gradient-to-r.from-sky-500.to-blue-600 {
+  background: #0284c7 !important;
+  color: #ffffff !important;
+}
+
+.bg-gradient-to-r.from-teal-500.to-indigo-600 {
+  background: #0f766e !important;
+  color: #ffffff !important;
+}
+
+.bg-gradient-to-r.from-blue-400.to-purple-500.bg-clip-text,
+.bg-gradient-to-r.from-blue-400.via-purple-500.to-pink-500.bg-clip-text {
+  background: none !important;
+  color: #2563eb !important;
+}
+
+/* Portal background layout overlay */
+.bg-slate-950\/80 {
+  background-color: rgba(15, 23, 42, 0.45) !important;
+}
+
+/* Universal border conversions */
+.border-slate-800,
+.border-slate-800\/80,
+.border-slate-850,
+.border-slate-700\/60,
+.border-slate-700\/40 {
+  border-color: #e2e8f0 !important;
+}
+
+/* Custom interactive selections buttons in portal */
+.text-slate-400.hover\:text-slate-200:hover {
+  color: #0f172a !important;
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Problem-Solving Master",
+  "description": "문제를 발견하고 MECE 원인 분석, 5Why 근본원인 도출, WBS 실행계획, 슬로건/컨셉 선정 및 1-Page 보고식 종합기획서를 도출하는 워크숍 교육용 기획 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
